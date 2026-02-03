@@ -1,0 +1,2 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[405],{2803:function(n,u,t){(window.__NEXT_P=window.__NEXT_P||[]).push(["/",function(){return t(5816)}])},5816:function(n,u,t){"use strict";t.r(u),t.d(u,{default:function(){return i}});var e=t(1527);function i(){return(0,e.jsx)("div",{children:"Hello Index"})}}},function(n){n.O(0,[888,774,179],function(){return n(n.s=2803)}),_N_E=n.O()}]);
+//# sourceMappingURL=index-36a979842f7ad2ff.js.map

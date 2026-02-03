@@ -1,0 +1,5 @@
+{
+    "devServerHostname": "localhost",
+    "devServerPort": 3001,
+    "devServerProtocol": "http://"
+}
